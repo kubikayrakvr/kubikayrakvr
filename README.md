@@ -29,7 +29,7 @@ I like it best when something I wrote in a simulator actually works on a real ve
 
 ## Other repos
 
-| | |
+| Repo | What it is |
 |---|---|
 | [Robot-Marketplace-and-Remote-Control-System](https://github.com/kubikayrakvr/Robot-Marketplace-and-Remote-Control-System) | A web app for buying a robot and then driving it remotely |
 | [teknofest_keyboard](https://github.com/kubikayrakvr/teknofest_keyboard) | Drive our test vehicle from the keyboard |
