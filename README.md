@@ -1,87 +1,50 @@
-<div align="center">
+# Hi, I'm Kayra 👋
 
-# Kubilay Kayra Kıvrak
+I'm a third-year Computer Engineering student at Yıldız Technical University in İstanbul.
 
-**Autonomous driving · LLM research · real-time systems**
+Most of my time goes into two things. With the student team **YTÜ AESK**, I write the part of an autonomous car that decides what to do next: when to change lanes, how to handle an intersection, what to do about the thing in the road. And with the **COSMOS research group** at YTÜ, I work on training language models and on figuring out what's going on inside them.
 
-Computer Engineering @ Yıldız Technical University · İstanbul
+I like it best when something I wrote in a simulator actually works on a real vehicle on a real track. It usually doesn't the first time, and that's where most of the learning happens.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![ROS 2](https://img.shields.io/badge/ROS_2-22314E?style=for-the-badge&logo=ros&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![Qt](https://img.shields.io/badge/Qt-41CD52?style=for-the-badge&logo=qt&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![ROS 2](https://img.shields.io/badge/ROS_2-22314E?style=flat-square&logo=ros&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Qt](https://img.shields.io/badge/Qt-41CD52?style=flat-square&logo=qt&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kubilay-kayra-k%C4%B1vrak-7a711b327/)
+## Some things that went well
 
-</div>
+- **TEKNOFEST Robotaxi:** 1st place in both the Original Vehicle and Ready Vehicle categories, in 2025 and 2026. I'm proud of this one: it's a team effort and I only wrote a piece of it.
+- **Shell Eco-marathon, autonomous urban concept:** 1st in 2025 and 2nd in 2026.
+- **RoboRacer (F1TENTH) simulation race:** 9th in 2025. Not a podium, but I learned a lot.
 
-<br/>
+## What I've been building
 
-I'm a Computer Engineering student at Yıldız Technical University. I build the **planning and decision-making software for autonomous vehicles** at YTÜ AESK, and I research **how large language models are trained and how they represent concepts** with the YTÜ CE COSMOS group. What ties it together is low-latency, modular software that works outside the simulator.
+**A behavior planner for our self-driving car.** It takes what the car sees (LiDAR and cameras) and what it knows about the road (Lanelet2 maps) and decides how to drive. I split it into a few independent pieces so we could swap sensors and algorithms without rewriting everything. I tested it in CARLA and AWSIM before it went on the real car. The first rough version is in [Lanelet2_Routing](https://github.com/kubikayrakvr/Lanelet2_Routing).
 
-## 🏆 Highlights
+**A Turkish math model.** A team project where we took a small Turkish GPT-2 and taught it to reason through math problems step by step, using SFT, then DPO, then GRPO. We ran the training on a GPU cluster. Everything is in [Cosmos-Proje](https://github.com/kubikayrakvr/Cosmos-Proje).
 
-| Competition | Result |
+**An autonomous turret.** I led the software for a turret that spots and tracks balloons. A YOLO model finds them, and a Qt app shows what the camera sees. The two talk through shared memory so nothing is copied around, which keeps it fast. See [Teknofest-Autonomous-Turret](https://github.com/kubikayrakvr/Teknofest-Autonomous-Turret).
+
+## Other repos
+
+| | |
 |---|---|
-| 🥇 **TEKNOFEST Robotaxi (Passenger Autonomous Vehicle)** | 1st place in both the Original Vehicle and Ready Vehicle categories, in 2025 and 2026 |
-| 🥇🥈 **Shell Eco-marathon, Autonomous Urban Concept** | 1st in 2025, 2nd in 2026 |
-| 🏁 **RoboRacer (F1TENTH) simulation race** | 9th in 2025 |
+| [Robot-Marketplace-and-Remote-Control-System](https://github.com/kubikayrakvr/Robot-Marketplace-and-Remote-Control-System) | A web app for buying a robot and then driving it remotely |
+| [teknofest_keyboard](https://github.com/kubikayrakvr/teknofest_keyboard) | Drive our test vehicle from the keyboard |
+| [ros2_template_node](https://github.com/kubikayrakvr/ros2_template_node) | The ROS 2 node skeleton I got tired of rewriting |
+| [optimizer-comparison](https://github.com/kubikayrakvr/optimizer-comparison) | GD, SGD and Adam written by hand, and an honest look at how they did (spoiler: nobody beat chance) |
+| [nav_hackathon](https://github.com/kubikayrakvr/nav_hackathon) | Messy-but-real code from an address-matching competition |
+| [omniclicker](https://github.com/kubikayrakvr/omniclicker) | An auto clicker and macro tool for Windows that got out of hand |
+| [university-coursework](https://github.com/kubikayrakvr/university-coursework) | Homework from C, Java, Verilog, assembly and signals classes |
 
-## 🧩 How my work fits together
+## What I'm working on now
 
-**Behavior planning for the autonomous vehicle**
-```mermaid
-flowchart LR
-    A[LiDAR + camera<br/>perception] --> M{{Mediator}}
-    B[Localization<br/>+ Lanelet2 map] --> M
-    M --> H[Hierarchical state machine<br/>lane change · intersections · obstacles]
-    H --> T[Trajectory]
-    T --> C[Control]
-```
-A loosely coupled design: a Mediator keeps perception, mapping and control isolated from each other, and a hierarchical state machine makes driving-mode transitions deterministic. It's validated in CARLA and AWSIM and on the real vehicle. Early prototype: [Lanelet2_Routing](https://github.com/kubikayrakvr/Lanelet2_Routing).
+- Getting a car to race well in **F1TENTH / RoboRacer**: classic controllers (MPC, LQR, Pure Pursuit) against a learned policy, built so it works across different simulators.
+- Seeing whether a language model can write and fix its own control code for a simulated **Unitree G1 humanoid**.
+- Interpretability research: what open-source language models actually know, and how we can tell.
 
-**Training a Turkish math-reasoning model**
-```mermaid
-flowchart LR
-    P[Continued<br/>pretraining] --> S[SFT] --> D[DPO] --> G[GRPO]
-    G --> E[GSM8K-style<br/>evaluation]
-```
-Multi-stage post-training of `turkish-gpt2-medium` on SLURM GPU clusters. Code: [Cosmos-Proje](https://github.com/kubikayrakvr/Cosmos-Proje).
+## Say hi
 
-**Autonomous turret: low-latency perception to UI**
-```mermaid
-flowchart LR
-    CAM[Camera] --> Y[YOLO tracker]
-    Y -- "JSON tracks<br/>POSIX shared memory" --> Q[Qt control UI]
-    Y -- "annotated frames" --> Q
-```
-Code: [Teknofest-Autonomous-Turret](https://github.com/kubikayrakvr/Teknofest-Autonomous-Turret).
-
-## 🚀 Projects
-
-| Project | What it is | Stack |
-|---|---|---|
-| [**Cosmos-Proje**](https://github.com/kubikayrakvr/Cosmos-Proje) | Team pipeline for post-training a Turkish math-reasoning model: SFT, DPO, GRPO | `Python` `PyTorch` `TRL` `SLURM` |
-| [**Teknofest-Autonomous-Turret**](https://github.com/kubikayrakvr/Teknofest-Autonomous-Turret) | YOLO target tracking with shared-memory IPC to a Qt live view | `C++` `Python` `Qt` `YOLO` |
-| [**Lanelet2_Routing**](https://github.com/kubikayrakvr/Lanelet2_Routing) | Early prototype of the OSM/Lanelet2 routing behind my behavior planner, visualized in RViz | `C++` `ROS` |
-| [**Robot-Marketplace-and-Remote-Control-System**](https://github.com/kubikayrakvr/Robot-Marketplace-and-Remote-Control-System) | Web app for selling robot units and operating the purchased hardware in real time | `Python` |
-| [**teknofest_keyboard**](https://github.com/kubikayrakvr/teknofest_keyboard) | Keyboard teleoperation for an autonomous vehicle over its ROS topics | `C++` `ROS` |
-| [**ros2_template_node**](https://github.com/kubikayrakvr/ros2_template_node) | Starter template for new ROS 2 nodes | `C++` `ROS 2` |
-| [**optimizer-comparison**](https://github.com/kubikayrakvr/optimizer-comparison) | Hand-written GD, steepest descent, SGD and Adam on Turkish Q&A embeddings | `Python` `PyTorch` |
-| [**nav_hackathon**](https://github.com/kubikayrakvr/nav_hackathon) | Turkish address matching for a Kaggle × Trendyol competition | `Python` `Transformers` |
-| [**omniclicker**](https://github.com/kubikayrakvr/omniclicker) | Windows auto clicker and macro recorder with image and pixel triggers | `Python` `OpenCV` |
-| [**university-coursework**](https://github.com/kubikayrakvr/university-coursework) | Coursework in C, Java, Verilog, assembly and Python | `C` `Java` `Verilog` |
-
-## 🔭 Currently
-- Localization and control for **F1TENTH / RoboRacer** racing: MPC, LQR and Pure Pursuit alongside a SAC reinforcement-learning policy, built to carry over between simulators
-- **LLM-generated closed-loop control policies** for a simulated Unitree G1 humanoid (MuJoCo), using a cross-task experience memory
-- Interpretability research on open-source LLMs
-
-<div align="center">
-
-*Always happy to talk autonomous driving, robotics or AI engineering.*
-
-</div>
+I'm always happy to talk about autonomous driving, robotics or language models. You can find me on [LinkedIn](https://www.linkedin.com/in/kubilay-kayra-k%C4%B1vrak-7a711b327/).
