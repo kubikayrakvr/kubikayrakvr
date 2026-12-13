@@ -1,78 +1,89 @@
 <div align="center">
 
-# Kubilay Kayra Kıvrak
+<img src="assets/header.svg" alt="Kubilay Kayra Kıvrak: autonomous driving, LLM research, real-time systems" width="100%"/>
 
-**Building robots that see, plan and drive, and language models that can do math in Turkish.**
-
-Computer Engineering @ Yıldız Technical University · İstanbul, Turkey 🇹🇷
+<br/>
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![ROS 2](https://img.shields.io/badge/ROS_2-22314E?style=for-the-badge&logo=ros&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 ![Qt](https://img.shields.io/badge/Qt-41CD52?style=for-the-badge&logo=qt&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kubilay-kayra-k%C4%B1vrak-7a711b327/)
 
 </div>
 
----
+<br/>
 
-## 🧭 What I'm into
+I'm a Computer Engineering student at Yıldız Technical University. I build the **planning and decision-making software for autonomous vehicles** at YTÜ AESK, and I research **how large language models are trained and how they represent concepts** with the YTÜ CE COSMOS group. What ties it together is low-latency, modular software that works outside the simulator.
+
+<img src="assets/focus.svg" alt="Focus areas" width="100%"/>
+
+## 🏆 Highlights
 
 | | |
 |---|---|
-| 🤖 **Autonomous systems** | Perception, routing and control for self-driving vehicles and turrets (Teknofest) with ROS and ROS 2 |
-| 👁️ **Computer vision** | Real-time YOLO tracking, with C++ and Qt tooling on top |
-| 🧠 **Language models** | Pretraining, SFT, DPO and GRPO for a Turkish math-reasoning model |
-| 🛠️ **Tools** | Desktop apps and scripts that save me (and others) time |
+| 🥇 **TEKNOFEST Robotaxi (Passenger Autonomous Vehicle)** | 1st place in both the Original Vehicle and Ready Vehicle categories, in 2025 and 2026 |
+| 🥇🥈 **Shell Eco-marathon, Autonomous Urban Concept** | 1st in 2025, 2nd in 2026 |
+| 🏁 **RoboRacer (F1TENTH) simulation race** | 9th in 2025 |
 
----
+## 🧩 How my work fits together
 
-## 🚀 Featured projects
+**Behavior planning for the autonomous vehicle**
+```mermaid
+flowchart LR
+    A[LiDAR + camera<br/>perception] --> M{{Mediator}}
+    B[Localization<br/>+ Lanelet2 map] --> M
+    M --> H[Hierarchical state machine<br/>lane change · intersections · obstacles]
+    H --> T[Trajectory]
+    T --> C[Control]
+```
+A loosely coupled design: a Mediator keeps perception, mapping and control isolated from each other, and a hierarchical state machine makes driving-mode transitions deterministic. It's validated in CARLA and AWSIM and on the real vehicle. Early prototype: [Lanelet2_Routing](https://github.com/kubikayrakvr/Lanelet2_Routing).
 
-### 🤖 Robotics & autonomy
+**Training a Turkish math-reasoning model**
+```mermaid
+flowchart LR
+    P[Continued<br/>pretraining] --> S[SFT] --> D[DPO] --> G[GRPO]
+    G --> E[GSM8K-style<br/>evaluation]
+```
+Multi-stage post-training of `turkish-gpt2-medium` on SLURM GPU clusters. Code: [Cosmos-Proje](https://github.com/kubikayrakvr/Cosmos-Proje).
+
+**Autonomous turret: low-latency perception to UI**
+```mermaid
+flowchart LR
+    CAM[Camera] --> Y[YOLO tracker]
+    Y -- "JSON tracks<br/>POSIX shared memory" --> Q[Qt control UI]
+    Y -- "annotated frames" --> Q
+```
+Code: [Teknofest-Autonomous-Turret](https://github.com/kubikayrakvr/Teknofest-Autonomous-Turret).
+
+## 🚀 Projects
+
 | Project | What it is | Stack |
 |---|---|---|
-| [**Teknofest-Autonomous-Turret**](https://github.com/kubikayrakvr/Teknofest-Autonomous-Turret) | YOLO balloon tracking for an autonomous turret, with shared-memory IPC to a Qt live view | `Python` `C++` `Qt` `YOLO` |
-| [**Robot-Marketplace-and-Remote-Control-System**](https://github.com/kubikayrakvr/Robot-Marketplace-and-Remote-Control-System) | Web app for selling robot units and operating the purchased hardware remotely in real time | `Python` `Web` |
-| [**Lanelet2_Routing**](https://github.com/kubikayrakvr/Lanelet2_Routing) | OSM map routing visualized in RViz with the Lanelet2 library | `C++` `ROS` |
-| [**teknofest_keyboard**](https://github.com/kubikayrakvr/teknofest_keyboard) | Keyboard teleoperation for an autonomous vehicle over its CAN-style ROS topics | `C++` `ROS` |
-| [**ros2_template_node**](https://github.com/kubikayrakvr/ros2_template_node) | Starter template for new ROS 2 nodes: params, launch file and boilerplate included | `C++` `ROS 2` |
+| [**Cosmos-Proje**](https://github.com/kubikayrakvr/Cosmos-Proje) | Team pipeline for post-training a Turkish math-reasoning model: SFT, DPO, GRPO | `Python` `PyTorch` `TRL` `SLURM` |
+| [**Teknofest-Autonomous-Turret**](https://github.com/kubikayrakvr/Teknofest-Autonomous-Turret) | YOLO target tracking with shared-memory IPC to a Qt live view | `C++` `Python` `Qt` `YOLO` |
+| [**Lanelet2_Routing**](https://github.com/kubikayrakvr/Lanelet2_Routing) | Early prototype of the OSM/Lanelet2 routing behind my behavior planner, visualized in RViz | `C++` `ROS` |
+| [**Robot-Marketplace-and-Remote-Control-System**](https://github.com/kubikayrakvr/Robot-Marketplace-and-Remote-Control-System) | Web app for selling robot units and operating the purchased hardware in real time | `Python` |
+| [**teknofest_keyboard**](https://github.com/kubikayrakvr/teknofest_keyboard) | Keyboard teleoperation for an autonomous vehicle over its ROS topics | `C++` `ROS` |
+| [**ros2_template_node**](https://github.com/kubikayrakvr/ros2_template_node) | Starter template for new ROS 2 nodes | `C++` `ROS 2` |
+| [**optimizer-comparison**](https://github.com/kubikayrakvr/optimizer-comparison) | Hand-written GD, steepest descent, SGD and Adam on Turkish Q&A embeddings | `Python` `PyTorch` |
+| [**nav_hackathon**](https://github.com/kubikayrakvr/nav_hackathon) | Turkish address matching for a Kaggle × Trendyol competition | `Python` `Transformers` |
+| [**omniclicker**](https://github.com/kubikayrakvr/omniclicker) | Windows auto clicker and macro recorder with image and pixel triggers | `Python` `OpenCV` |
+| [**university-coursework**](https://github.com/kubikayrakvr/university-coursework) | Coursework in C, Java, Verilog, assembly and Python | `C` `Java` `Verilog` |
 
-### 🧠 Machine learning
-| Project | What it is | Stack |
-|---|---|---|
-| [**Cosmos-Proje**](https://github.com/kubikayrakvr/Cosmos-Proje) | Team pipeline for training a Turkish math-reasoning model: pretraining, SFT, DPO and GRPO | `Python` `PyTorch` `TRL` |
-| [**optimizer-comparison**](https://github.com/kubikayrakvr/optimizer-comparison) | Hand-written GD, steepest descent, SGD and Adam compared on Turkish Q&A embeddings | `Python` `PyTorch` |
-| [**nav_hackathon**](https://github.com/kubikayrakvr/nav_hackathon) | Turkish address matching for a Kaggle × Trendyol competition: extractors, BERT embeddings and FAISS | `Python` `Transformers` |
+## 🔭 Currently
+- Localization and control for **F1TENTH / RoboRacer** racing: MPC, LQR and Pure Pursuit alongside a SAC reinforcement-learning policy, built to carry over between simulators
+- **LLM-generated closed-loop control policies** for a simulated Unitree G1 humanoid (MuJoCo), using a cross-task experience memory
+- Interpretability research on open-source LLMs
 
-### 🛠️ Tools
-| Project | What it is | Stack |
-|---|---|---|
-| [**omniclicker**](https://github.com/kubikayrakvr/omniclicker) | Windows auto clicker and macro recorder with image and pixel triggers, a scheduler and a text expander | `Python` `Tkinter` `OpenCV` |
-| [**whatsapp-member-sorter**](https://github.com/kubikayrakvr/whatsapp-member-sorter) | Turns WhatsApp group exports into clean per-department Excel lists | `Python` `pandas` |
-
-📚 Coursework from my degree (C, Java, Verilog, assembly, Python) lives in [**university-coursework**](https://github.com/kubikayrakvr/university-coursework).
-
----
-
-## 📈 GitHub stats
+<img src="assets/footer.svg" alt="" width="100%"/>
 
 <div align="center">
 
-![Kubilay's GitHub stats](https://github-readme-stats.vercel.app/api?username=kubikayrakvr&show_icons=true&hide_border=true&count_private=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=kubikayrakvr&layout=compact&hide_border=true)
-
-</div>
-
----
-
-<div align="center">
-
-<!-- Add your own links here, for example: -->
-<!-- [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/your-handle) -->
-
-*Always up for a conversation about robotics, ML or a good side project.*
+*Always happy to talk autonomous driving, robotics or AI engineering.*
 
 </div>
