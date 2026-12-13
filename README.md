@@ -1,8 +1,10 @@
 <div align="center">
 
-<img src="assets/header.svg" alt="Kubilay Kayra Kıvrak: autonomous driving, LLM research, real-time systems" width="100%"/>
+# Kubilay Kayra Kıvrak
 
-<br/>
+**Autonomous driving · LLM research · real-time systems**
+
+Computer Engineering @ Yıldız Technical University · İstanbul
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
@@ -19,8 +21,6 @@
 <br/>
 
 I'm a Computer Engineering student at Yıldız Technical University. I build the **planning and decision-making software for autonomous vehicles** at YTÜ AESK, and I research **how large language models are trained and how they represent concepts** with the YTÜ CE COSMOS group. What ties it together is low-latency, modular software that works outside the simulator.
-
-<img src="assets/focus.svg" alt="Focus areas" width="100%"/>
 
 ## 🏆 Highlights
 
@@ -79,8 +79,6 @@ Code: [Teknofest-Autonomous-Turret](https://github.com/kubikayrakvr/Teknofest-Au
 - Localization and control for **F1TENTH / RoboRacer** racing: MPC, LQR and Pure Pursuit alongside a SAC reinforcement-learning policy, built to carry over between simulators
 - **LLM-generated closed-loop control policies** for a simulated Unitree G1 humanoid (MuJoCo), using a cross-task experience memory
 - Interpretability research on open-source LLMs
-
-<img src="assets/footer.svg" alt="" width="100%"/>
 
 <div align="center">
 
