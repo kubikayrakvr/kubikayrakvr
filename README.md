@@ -24,7 +24,7 @@ I'm a Computer Engineering student at Yıldız Technical University. I build the
 
 ## 🏆 Highlights
 
-| | |
+| Competition | Result |
 |---|---|
 | 🥇 **TEKNOFEST Robotaxi (Passenger Autonomous Vehicle)** | 1st place in both the Original Vehicle and Ready Vehicle categories, in 2025 and 2026 |
 | 🥇🥈 **Shell Eco-marathon, Autonomous Urban Concept** | 1st in 2025, 2nd in 2026 |
