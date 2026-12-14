@@ -2,7 +2,7 @@
 
 I'm a third-year Computer Engineering student at Yıldız Technical University in İstanbul.
 
-Most of my time goes into two things. With the student team **YTÜ AESK**, I work on path and behavior planning for their autonomous vehicles. And with the **COSMOS research group** at YTÜ, I work on training language models and on figuring out what's going on inside them.
+Most of my time goes into two things. With the student team **YTÜ AESK**, I work on autonomous driving software: path and behavior planning for the team's vehicles, and localization and control for F1TENTH / RoboRacer racing. And with the **COSMOS research group** at YTÜ, I work on training language models and on figuring out what's going on inside them.
 
 I'm most interested in work that carries over from simulation to a real vehicle on a real track.
 
