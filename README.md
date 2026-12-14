@@ -1,9 +1,8 @@
 # Hi, I'm Kayra 👋
 
-I'm a third-year Computer Engineering student at Yıldız Technical University in İstanbul, working on autonomous driving and language models.
+I'm a third-year Computer Engineering student at Yıldız Technical University in İstanbul.
 
-- **Autonomous driving:** path and behavior planning for the self-driving cars of YTÜ AESK
-- **Language models:** post-training and interpretability research with the COSMOS group at YTÜ
+Most of my time goes into two things. With the student team **YTÜ AESK**, I work on path and behavior planning for their autonomous vehicles. And with the **COSMOS research group** at YTÜ, I work on training language models and on figuring out what's going on inside them.
 
 I'm most interested in work that carries over from simulation to a real vehicle on a real track.
 
