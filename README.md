@@ -31,13 +31,14 @@ I'm most interested in work that carries over from simulation to a real vehicle 
 
 | Repo | What it is |
 |---|---|
+| [Understood](https://github.com/kubikayrakvr/Understood) | Turns the code I write with AI agents into short lessons on my phone, so I can learn the ideas behind it and more in my daily life |
 | [Robot-Marketplace-and-Remote-Control-System](https://github.com/kubikayrakvr/Robot-Marketplace-and-Remote-Control-System) | A web app for buying a robot and then driving it remotely |
 | [teknofest_keyboard](https://github.com/kubikayrakvr/teknofest_keyboard) | Drive our test vehicle from the keyboard |
 | [ros2_template_node](https://github.com/kubikayrakvr/ros2_template_node) | A starter skeleton for new ROS 2 nodes |
-| [optimizer-comparison](https://github.com/kubikayrakvr/Optimizer_Comparison) | Gradient descent, steepest descent, SGD and Adam written by hand and compared on Turkish Q&A embeddings |
+| [Optimizer_Comparison](https://github.com/kubikayrakvr/Optimizer_Comparison) | Gradient descent, steepest descent, SGD and Adam written by hand and compared on Turkish Q&A embeddings |
 | [nav_hackathon](https://github.com/kubikayrakvr/nav_hackathon) | My entry for an address-matching competition (Kaggle × Trendyol), with its iterations |
-| [omniclicker](https://github.com/kubikayrakvr/OmniClicker) | An auto clicker and macro recorder for Windows |
-| [university-coursework](https://github.com/kubikayrakvr/University_Coursework) | Homework from C, Java, Verilog, assembly and signals classes |
+| [OmniClicker](https://github.com/kubikayrakvr/OmniClicker) | An auto clicker and macro recorder for Windows |
+| [University_Coursework](https://github.com/kubikayrakvr/University_Coursework) | Homework from C, Java, Verilog, assembly and signals classes |
 
 ## What I'm working on now
 
